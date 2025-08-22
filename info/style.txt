@@ -1,0 +1,60 @@
+Core Elements of the Style
+	1. UI Windows & Frames
+
+	Rounded but chunky borders (not sleek like today’s UIs).
+
+	Gradients & soft pastels (instead of harsh primary colors).
+
+	Drop shadows for depth (but soft, not Material Design style).
+
+	Pixel-style icons (like MSN Messenger or WinXP).
+
+	3D beveled edges sometimes mixed with flat, cute colors.
+
+Example: “Tweeter” window is like an old WinXP pop-up, but with pink gradients and soft fonts.
+
+2. Typography
+
+	Pixel fonts or bitmap fonts (e.g. MS Sans Serif, Chicago, Pixel Arial, Press Start 2P).
+
+	Alternatively, rounded cute sans-serifs (like Comic Sans, but modern alternatives include Fredoka, Nunito, Quicksand).
+
+	All caps for buttons, lowercase for casual text.
+
+3. Icons & Graphics
+
+	Pixel art icons (floppy disks, stars, hearts, old MSN emoji).
+
+	Cute emoji replacements 🌸💫✨.
+
+	Simple line icons with pastel fills.
+
+	Use animated GIFs or sprites for extra nostalgic charm.
+
+4. Colors
+
+	Pastel purples, pinks, blues, mint.
+
+	Soft gradients (linear or radial).
+
+	Occasional neon accent for contrast (like lime green call button).
+
+5. Layout & Interaction
+
+	Pop-up windows (layered, draggable if you want authenticity).
+
+	Tabs, dropdowns, dialog boxes like Win98/XP but recolored.
+
+	“Cluttered but cute” vibe (not minimalist).
+
+	Interaction feels personal & cozy, not business-like.
+
+Components to Build
+
+Window Component (Draggable)
+
+Taskbar
+
+Chat pop-ups
+
+Fake social media feed (like “Tweeter”)
